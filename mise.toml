@@ -2,12 +2,14 @@
 "github:crate-ci/committed" = "latest"
 dprint = "latest"
 fnox = "1.28.0"
-gitleaks = "latest"
-lefthook = "latest"
 pitchfork = "latest"
+arbitre = "3.1.0"
+shellcheck = "0.12.0"
+hk = "2.17.0"
+betterleaks = "2.0.3"
 
 [hooks]
-postinstall = "lefthook install"
+postinstall = "hk install --mise"
 
 [tasks.fmt]
 description = "Formats all supported files"
